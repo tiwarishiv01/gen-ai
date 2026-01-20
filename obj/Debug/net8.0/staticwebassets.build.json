@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "VO2w7jj5LHOPP5pfVCGbP0PeG4hnk7Pqku5p5JDTn8M=",
+  "Source": "AgenticAI",
+  "BasePath": "_content/AgenticAI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "AgenticAI\\wwwroot",
+      "Source": "AgenticAI",
+      "ContentRoot": "C:\\Users\\shivesti\\Code\\GenAI\\AgenticAI\\wwwroot\\",
+      "BasePath": "_content/AgenticAI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\shivesti\\Code\\GenAI\\AgenticAI\\wwwroot\\css\\styles.css",
+      "SourceId": "AgenticAI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shivesti\\Code\\GenAI\\AgenticAI\\wwwroot\\",
+      "BasePath": "_content/AgenticAI",
+      "RelativePath": "css/styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\shivesti\\Code\\GenAI\\AgenticAI\\wwwroot\\index.html",
+      "SourceId": "AgenticAI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shivesti\\Code\\GenAI\\AgenticAI\\wwwroot\\",
+      "BasePath": "_content/AgenticAI",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\shivesti\\Code\\GenAI\\AgenticAI\\wwwroot\\js\\app.js",
+      "SourceId": "AgenticAI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shivesti\\Code\\GenAI\\AgenticAI\\wwwroot\\",
+      "BasePath": "_content/AgenticAI",
+      "RelativePath": "js/app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\app.js"
+    }
+  ]
+}
